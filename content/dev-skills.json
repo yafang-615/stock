@@ -1,0 +1,30 @@
+[
+  {
+    "id": "frontend-ui-engineering",
+    "name": "Frontend UI Engineering",
+    "kind": "development",
+    "description": "建立可存取、可響應、具產品品質的原生前端介面，涵蓋版面、狀態、無障礙與避免 AI 生成感。",
+    "source": "https://github.com/addyosmani/agent-skills/blob/main/skills/frontend-ui-engineering/SKILL.md",
+    "license": "MIT",
+    "updated": "2026-12-10"
+  },
+  {
+    "id": "accessibility-engineering",
+    "name": "Accessibility Engineering",
+    "kind": "development",
+    "description": "以 WCAG 2.2 AA 稽核既有介面，透過自動工具與人工測試找出並修復無障礙問題。",
+    "source": "https://github.com/addyosmani/agent-skills/blob/main/skills/accessibility-engineering/SKILL.md",
+    "checklist": "https://github.com/isofuckungtired/115-1-AI/blob/main/.claude/skills/accessibility-engineering/references/shared/accessibility-checklist.md",
+    "license": "MIT",
+    "updated": "2026-12-10"
+  },
+  {
+    "id": "unslop",
+    "name": "unslop",
+    "kind": "development",
+    "description": "從產品本身找出視覺方向，依序整理間距、色彩、圖示、文案、字體、版面與動態，讓介面不再像 AI 生成。",
+    "source": "https://github.com/heydamir/unslop/blob/main/skills/unslop/SKILL.md",
+    "license": "CC BY 4.0",
+    "updated": "2026-12-10"
+  }
+]

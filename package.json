@@ -1,0 +1,12 @@
+{
+  "name": "fincoach-classroom",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "lint": "node scripts/check-js.mjs",
+    "a11y": "node scripts/a11y-audit.mjs"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "oneOf": [
+    {
+      "type": "string",
+      "minLength": 1
+    },
+    {
+      "type": "object",
+      "required": [
+        "course",
+        "questions",
+        "keys",
+        "id"
+      ]
+    },
+    {
+      "type": "object",
+      "required": [
+        "course",
+        "score",
+        "total",
+        "review",
+        "at"
+      ]
+    }
+  ]
+}

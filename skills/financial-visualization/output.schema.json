@@ -1,0 +1,8 @@
+{
+  "enum": [
+    "compound",
+    "inflation",
+    "return",
+    "allocation"
+  ]
+}

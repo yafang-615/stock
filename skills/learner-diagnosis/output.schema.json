@@ -1,0 +1,8 @@
+{
+  "enum": [
+    "unknown",
+    "wrong",
+    "novice",
+    "supported"
+  ]
+}

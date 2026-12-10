@@ -1,0 +1,36 @@
+{
+  "type": "array",
+  "maxItems": 3,
+  "items": {
+    "type": "object",
+    "required": [
+      "documentId",
+      "chunkId",
+      "name",
+      "location",
+      "text"
+    ],
+    "properties": {
+      "documentId": {
+        "type": "string",
+        "minLength": 1
+      },
+      "chunkId": {
+        "type": "string",
+        "minLength": 1
+      },
+      "name": {
+        "type": "string",
+        "minLength": 1
+      },
+      "location": {
+        "type": "string",
+        "minLength": 1
+      },
+      "text": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  }
+}
